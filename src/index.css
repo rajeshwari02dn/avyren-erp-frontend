@@ -1,0 +1,26 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0a0e1a; color: #f1f5f9; font-family: 'DM Sans', sans-serif; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0a0e1a; }
+::-webkit-scrollbar-thumb { background: #1e2d47; border-radius: 3px; }
+
+/* Mobile responsive helpers */
+@media (max-width: 767px) {
+  /* Force single column grids on mobile */
+  [style*="grid-template-columns: 1fr 1fr"] {
+    grid-template-columns: 1fr !important;
+  }
+  [style*="grid-template-columns: 1fr 1fr 1fr"] {
+    grid-template-columns: 1fr 1fr !important;
+  }
+  /* Reduce padding on mobile */
+  [style*="padding: 28px"] {
+    padding: 16px !important;
+  }
+  /* Stack flex rows on mobile */
+  .mobile-stack {
+    flex-direction: column !important;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600;700&display=swap');
